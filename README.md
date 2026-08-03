@@ -54,9 +54,6 @@ DB_DATABASE=sim_bmn
 DB_USERNAME=root
 DB_PASSWORD=
 
-```bash
 php artisan key:generate
-```bash
 php artisan storage:link
-```bash
 php artisan serve
