@@ -47,3 +47,12 @@ Buka Terminal baru (tekan `Ctrl + \``).
 Jalankan komando berikut di terminal untuk mengunduh semua paket komponen yang dibutuhkan Laravel:
 ```bash
 composer install
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=sim_bmn
+DB_USERNAME=root
+DB_PASSWORD=
+php artisan key:generate
+php artisan storage:link
+php artisan serve
